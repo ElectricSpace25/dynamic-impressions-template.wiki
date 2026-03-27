@@ -46,7 +46,7 @@ Simply displays the message "Press continue to begin the experiment." with a con
 **Customization:** The message and button text can be customized in `main.js` under `const startMessageTrial`.
 
 ***
-# Video Timeline
+## (Video Timeline)
 
 The following 3 trials are repeated for every video the participant sees.
 
