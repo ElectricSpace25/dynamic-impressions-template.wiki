@@ -1,3 +1,8 @@
+## Parameters
+These are all of the parameters for the video description plugin.
+
+`video_path` is the only required parameter.
+
 | Parameter | Default | Description |
 | :-- | :-- | :-- |
 | `video_path` | undefined | The full path to the video. |
@@ -17,3 +22,25 @@
 | `demo` | false | If true, enable demo mode. |
 | `demo_text` | <p>Before we start, let's do a practice trial</p><p>Please pause the video and practice entering words</p><p>The study will begin after this practice trial</p> | Text to display on the video when in demo mode. |
 | `debug_logs` | false | If true, display prints useful for debugging. |
+
+## Example
+Here is an example of a video description trial with many parameters customized. Note that you will probably never need to do this, since many parameters can be left as their default. You can also change the default for each parameter in `custom-plugin-video-description.js`.
+
+```js
+const videoTrial = {
+    type: jsPsychVideoDescription,
+    video_path: jsPsych.timelineVariable("video_path"),
+    video_name: jsPsych.timelineVariable("video_name"),
+    video_id: jsPsych.timelineVariable("video_id"),
+    condition: jsPsych.timelineVariable("condition"),
+    instruction_text: "Enter one word at a time, using as many words as would be helpful.",
+    default_notice_text: "Click on the video or press space to pause and make an entry.",
+    paused_notice_text: "You cannot unpause until you submit your list of words.",
+    too_early_notice_text: "Please wait slightly longer before pausing again.",
+    repeat_word_notice_text: "You cannot add a word already in the list.",
+    final_impressions_text: "Please add any final words that you feel describe this person. You must include at least two.",
+    input_placeholder_text: "e.g. 'happy', 'trustworthy'",
+    pause_cooldown: 2000,
+    debug_logs: config.DEBUG_LOGS,
+};
+```
