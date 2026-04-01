@@ -58,7 +58,7 @@ Checks if the participant is still in fullscreen mode. If not, prompts them to r
 ## Video Trial
 Displays a video on the left and a form to enter words on the right. The video starts paused, with text prompting the participant to enter words. Only letters and hyphens (-) can be typed in the textbox. Pressing enter will add the typed word to the list, and clicking the "X" button next to a word will remove it from the list. If at least one word is in the list, the participant can press the submit button to submit the list of words and resume the video. The video can be paused again after a 2 second cooldown by pressing the spacebar or clicking the video. When the video ends, the video is removed and the participant must enter at least 2 more words to finish the trial.
 
-**Customization:** TBD
+**Customization:** All text and several other parameters can be customized. [See here for details.](https://github.com/ElectricSpace25/dynamic-impressions-template/wiki/Video-Trial-Parameters)
 
 ## Rating Trial (SurveyJS)
 Instructs the participant to rate the person in the video on various traits using the provided sliders.
