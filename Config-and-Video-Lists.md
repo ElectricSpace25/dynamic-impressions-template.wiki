@@ -1,14 +1,23 @@
 ## Config Options
-`VIDEO_PATH`: The base path where your videos are stored.
+`VIDEO_PATH`: The base path where your videos are stored
 
 `SHUFFLE_ALL`: When true, shuffles the order of order of all v. This will override the shuffle option for individual lists and makes SHUFFLE_LIST_ORDER
 
 `SHUFFLE_LIST_ORDER`: Shuffles the order of the video lists (NOT the order of the videos within the lists)
 
-`EXCLUSIVE_INDEX_MODE`: When enabled, ensures that if a participant sees a video from List A, they won't see the corresponding version at the same index in List B (or any other list). See the wiki page for more information.
+`EXCLUSIVE_INDEX_MODE`: When enabled, ensures that if a participant sees a video from List A, they won't see the corresponding version at the same index in List B (or any other list). See [[Exclusive Index Mode]] for more information.
 
-`DEBUG_LOGS`: 
+`COMPLETION_MESSAGE`: Message shown to participants before redirection upon successful completion of the study
 
+`COMPLETION_LINK`: Link participants are redirected to 2 seconds after seeing the completion message
+
+`FAILURE_MESSAGE`: Message shown to participants before redirection upon early termination of the study
+
+`FAILURE_LINK`: Link participants are redirected to 2 seconds after seeing the failure message
+
+`DEBUG_LOGS`: When enabled, logs debug messages to the console, which can be seen in the browser using inspect element. Disable this before officially running your study.
+
+`DEBUG_SAVE`: When enabled, saves data to your downloads folder instead of to a server and does not redirect. Useful for local testing. Disable this before officially running your study.
 
 ## Video Lists
 A video list looks like this:
