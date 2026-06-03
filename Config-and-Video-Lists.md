@@ -7,11 +7,7 @@
 
 `EXCLUSIVE_INDEX_MODE`: When enabled, ensures that if a participant sees a video from List A, they won't see the corresponding version at the same index in List B (or any other list). See [[Exclusive Index Mode]] for more information.
 
-`COMPLETION_MESSAGE`: Message shown to participants before redirection upon successful completion of the study
-
 `COMPLETION_LINK`: Link participants are redirected to 2 seconds after seeing the completion message
-
-`FAILURE_MESSAGE`: Message shown to participants before redirection upon early termination of the study
 
 `FAILURE_LINK`: Link participants are redirected to 2 seconds after seeing the failure message
 
