@@ -75,4 +75,4 @@ Asks the participant for their age, gender, race, education level, and feedback.
 ## Completion Trial (SurveyJS)
 This trial marks the study as complete, notifying the program to save the data and provide the participant with the completion code when redirecting them to Prolific. It also saves the Prolific ID, start time, and end time to data. The participant will see a simple thank you message and a button to complete the study.
 
-**Customization:** The message and button text can be customized in `content.js` under `export const completionContent`.The redirection message and completion code can be customized in `init.js` under `export const jsPsych`.
+**Customization:** The message and button text can be customized in `content.js` under `export const completionContent`. The redirection message can be customized in `init.js` under `export const jsPsych`. The completion (and failure) URL can be customized in `config.js` by changing COMPLETION_LINK (and FAILURE_LINK).
