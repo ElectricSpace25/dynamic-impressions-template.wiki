@@ -15,6 +15,8 @@
 
 `DEBUG_SAVE`: When enabled, saves data to your downloads folder instead of to a server and does not redirect. Useful for local testing. Disable this before officially running your study.
 
+`DEBUG_QUICK`: When enabled, videos end after 5 seconds. Useful for accelerating testing. Disable this before officially running your study.
+
 ## Video Lists
 A video list looks like this:
 
