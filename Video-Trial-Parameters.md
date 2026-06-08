@@ -22,6 +22,7 @@ These are all of the parameters for the video description plugin.
 | `demo` | false | If true, enable demo mode. |
 | `demo_text` | <p>Before we start, let's do a practice trial</p><p>Please pause the video and practice entering words</p><p>The study will begin after this practice trial</p> | Text to display on the video when in demo mode. |
 | `debug_logs` | false | If true, display prints useful for debugging. |
+| `debug_quick` | false | If true, videos after 5 seconds. |
 
 ## Example
 Here is an example of a video description trial with many parameters customized. Note that you will probably never need to do this, since many parameters can be left as their default. You can also change the default for each parameter in `custom-plugin-video-description.js`.
@@ -42,5 +43,6 @@ const videoTrial = {
     input_placeholder_text: "e.g. 'happy', 'trustworthy'",
     pause_cooldown: 2000,
     debug_logs: config.DEBUG_LOGS,
+    debug_quick: config.DEBUG_QUICK,
 };
 ```
