@@ -78,6 +78,6 @@ For each video list in `config.js`, these steps are repeated:
 4. The list of chosen videos is added to a final video list.
 
 After going through every list, one of three things occur:
-- If SHUFFLE_ALL is enabled, the final list is flattened (Instead of [[A, B], [C, D]], it becomes [A, B, C, D]) and shuffled
+- If SHUFFLE_ALL is enabled, the final list is flattened (Instead of `[[A, B], [C, D]]`, it becomes `[A, B, C, D]`) and shuffled
 - Otherwise, if SHUFFLE_LIST_ORDER is enabled, the final list is shuffled BEFORE flattening. This shuffles the order of the lists while maintaining the order of the contents of each list.
 - Otherwise, the final list is just flattened.
