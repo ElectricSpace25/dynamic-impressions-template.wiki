@@ -1,7 +1,7 @@
 A Python cleanup script (`cleanup.py`) is included in this repository. It will read **ALL** CSV files in the `data` folder and create 4 files:
 
 ### words.csv
-| subject_id | word | timestamp | response_state | video | video_id | condition |
+| subject_id | word | timestamp | response_state | video | video_id | list_name|
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | 
 | mn3q7bp9pj73o6npr7 | happy | 26.862329 | during | v1.mp4 | 0 | control | 
 
