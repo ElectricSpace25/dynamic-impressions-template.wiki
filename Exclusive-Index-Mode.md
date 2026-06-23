@@ -5,7 +5,7 @@ Let's say you have a set of original videos and a set of "disrupted" versions.
 ```js
 export const videoLists = [
     {
-        condition: "control",
+        listName: "control",
         selectionNum: 2,
         shuffle: true,
         videos: [
@@ -16,7 +16,7 @@ export const videoLists = [
         ]
     },
     {
-        condition: "disrupted",
+        listName: "disrupted",
         selectionNum: 2,
         shuffle: true,
         videos: [
