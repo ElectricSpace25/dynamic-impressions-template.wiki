@@ -22,7 +22,7 @@ A video list looks like this:
 
 ```js
 {
-    condition: "control",
+    listName: "default",
     selectionNum: 2,
     shuffle: true,
     videos: [
@@ -32,7 +32,7 @@ A video list looks like this:
     ]
 }
 ```
-`condition`: Every list must have a unique condition name. This name will be saved in the data CSV.
+`listName`: Every list must have a unique name. This name will be saved in the data CSV.
 
 `selectionNum`: How many videos will be selected from this list. Cannot be higher than the number of videos in the list.
 
@@ -45,7 +45,7 @@ You can add as many video lists as you want. Remember to separate them with a co
 ```js
 export const videoLists = [
     {
-        condition: "control",
+        listName: "default",
         selectionNum: 2,
         shuffle: false,
         videos: [
@@ -55,7 +55,7 @@ export const videoLists = [
         ]
     },
     {
-        condition: "example", 
+        listName: "example", 
         selectionNum: 2,
         shuffle: false,
         videos: [
