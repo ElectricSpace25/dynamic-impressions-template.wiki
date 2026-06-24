@@ -6,9 +6,6 @@ These are all of the parameters for the video description plugin.
 | Parameter | Default | Description |
 | :-- | :-- | :-- |
 | `video_path` | undefined | The full path to the video. |
-| `video_name` | null | The name of the video to be saved in the data output. |
-| `video_id` | null | The index of the video within its list (only relevant for Exclusive Index Mode). |
-| `condition` | null | The condition associated with the video. |
 | `instruction_text` | Enter one word at a time, using as many words as would be helpful. | Text displayed under the word list when the video is paused. |
 | `default_notice_text` | Click on the video or press space to pause and make an entry. | Text displayed under the video when the video is playing. |
 | `paused_notice_text` | You cannot unpause until you submit your list of words. | Text displayed under the video when the video is paused. |
@@ -31,9 +28,6 @@ Here is an example of a video description trial with many parameters customized.
 const videoTrial = {
     type: jsPsychVideoDescription,
     video_path: jsPsych.timelineVariable("video_path"),
-    video_name: jsPsych.timelineVariable("video_name"),
-    video_id: jsPsych.timelineVariable("video_id"),
-    condition: jsPsych.timelineVariable("condition"),
     instruction_text: "Enter one word at a time, using as many words as would be helpful.",
     default_notice_text: "Click on the video or press space to pause and make an entry.",
     paused_notice_text: "You cannot unpause until you submit your list of words.",
