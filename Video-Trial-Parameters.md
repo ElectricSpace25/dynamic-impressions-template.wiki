@@ -5,7 +5,7 @@ These are all of the parameters for the video description plugin.
 
 | Parameter | Default | Description |
 | :-- | :-- | :-- |
-| `video_path` | undefined | The full path to the video. |
+| `video` | undefined | The full path to the video. |
 | `instruction_text` | Enter one word at a time, using as many words as would be helpful. | Text displayed under the word list when the video is paused. |
 | `default_notice_text` | Click on the video or press space to pause and make an entry. | Text displayed under the video when the video is playing. |
 | `paused_notice_text` | You cannot unpause until you submit your list of words. | Text displayed under the video when the video is paused. |
@@ -27,7 +27,7 @@ Here is an example of a video description trial with many parameters customized.
 ```js
 const videoTrial = {
     type: jsPsychVideoDescription,
-    video_path: jsPsych.timelineVariable("video_path"),
+    video: jsPsych.timelineVariable("video_path"),
     instruction_text: "Enter one word at a time, using as many words as would be helpful.",
     default_notice_text: "Click on the video or press space to pause and make an entry.",
     paused_notice_text: "You cannot unpause until you submit your list of words.",
