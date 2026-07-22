@@ -14,8 +14,6 @@ These are all of the parameters for the video description plugin.
 | `final_impressions_text` | Please add any final words that you feel describe this person. You must include at least two. | Text displayed below the word list after the video ended. |
 | `input_placeholder_text` | e.g. 'happy', 'trustworthy' | Gray text displayed inside the textbox when empty. Should provide examples of what to type. Cannot contain double quotes. |
 | `pause_cooldown` | 2000 | Duration in milliseconds before the video can be paused again after resuming. |
-| `break_start` | null | Time in seconds when the disruption starts. |
-| `break_end` | null | Time in seconds when the disruption ends. |
 | `demo` | false | If true, enable demo mode. |
 | `demo_text` | <p>Before we start, let's do a practice trial</p><p>Please pause the video and practice entering words</p><p>The study will begin after this practice trial</p> | Text to display on the video when in demo mode. |
 | `debug_logs` | false | If true, display prints useful for debugging. |
